@@ -1,0 +1,6 @@
+A-phase: 29 passed in 0.05s
+M1-median-to-mean: returncode=1 restored_sha_ok=True
+M2-disable-low-adoption-flag: returncode=1 restored_sha_ok=True
+M3-drop-missing-source: returncode=1 restored_sha_ok=True
+C-phase: 29 passed in 0.11s
+MUTATION CHECK: PASS (mutants caught 3/3)
